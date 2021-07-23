@@ -12,19 +12,23 @@ an optimizing pass can determine, which parts need to be actually linked and whi
 
 Library                                                                      | Description 
 -----------------------------------------------------------------------------|----------------------
-[Foundation](//github.com/MulleFoundation/Foundation)                                   | The MulleFoundation plus compatibility code
-[MulleFoundation](//github.com/MulleFoundation/MulleFoundation)                         | A convenient wrapper for the  MulleFoundation libraries
+[Foundation](//github.com/MulleFoundation/Foundation)                                    | The MulleFoundation plus compatibility code
+[MulleFoundation](//github.com/MulleFoundation/MulleFoundation)                          | A convenient wrapper for the  MulleFoundation libraries
+[MulleObjCArchiverFoundation](//github.com/MulleFoundation/MulleObjCArchiverFoundation ) | Serilization functionality with NSArchiver, NSUnarchiver
 [MulleObjCCalendarFoundation](//github.com/MulleFoundation/MulleObjCCalendarFoundation ) | Calendar functionality with NSCalendar
 [MulleObjCContainerFoundation](//github.com/MulleFoundation/MulleObjCContainerFoundation ) | Container classes like NSArray, NSSet, NSDictionary
 [MulleObjCExpatFoundation](//github.com/MulleFoundation/MulleObjCExpatFoundation)       | XML parser based on MulleObjCStandardFoundation and libexpat 
 [MulleObjCInetOSFoundation](//github.com/MulleFoundation/MulleObjCInetOSFoundation)     | OS specific extensions with NSURL 
 [MulleObjCKVCFoundation](//github.com/MulleFoundation/MulleObjCKVCFoundation)           | Key-Value-Coding based on MulleObjCFoundation and mulle-objc
+[MulleObjCLockFoundation](//github.com/MulleFoundation/MulleObjCLockFoundation)         | NSLock and other locking classes
 [MulleObjCMathFoundation](//github.com/MulleFoundation/MulleObjCMathFoundation)         | NSNumber refines that use the math library  
 [MulleObjCOSFoundation](//github.com/MulleFoundation/MulleObjCOSFoundation)             | Platform-dependent classes and categories like NSTask, NSPipe 
+[MulleObjCPlistFoundation](//github.com/MulleFoundation/MulleObjCPlistFoundation)       | Propertylist reading and writing 
 [MulleObjCStandardFoundation](//github.com/MulleFoundation/MulleObjCStandardFoundation) | Platform-independent Objective-C classes, like NSString, NSArray, NSNotificationCenter
 [MulleObjCUnicodeFoundation ](//github.com/MulleFoundation/MulleObjCUnicodeFoundation  )| Unicode NSCharacterset and NSString methods
 [MulleObjCValueFoundation ](//github.com/MulleFoundation/MulleObjCValueFoundation  )    | Value classes NSNumber, NSString, NSDate, NSData 
 [objc-compat](//github.com/MulleFoundation/objc-compat)                                 | Glue for Objective-C code to support different runtimes
+[mulle-bunchobjects](//github.com/MulleFoundation/mulle-bunchobjects)                   | Object creation in batches
 
 Library                                                                     | Description
 ----------------------------------------------------------------------------|----------------------
