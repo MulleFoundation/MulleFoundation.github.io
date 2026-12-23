@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <meta name="theme-color" content="#0a111a">
+
+   <title>MulleFoundation — The Foundation library for mulle-objc</title>
+   <meta name="description" content="MulleFoundation is the Foundation library for mulle-objc: value and container classes, property lists, key-value coding, archiving, calendars, Unicode, locking and the platform layer.">
+   <meta name="keywords" content="MulleFoundation, mulle-objc, Objective-C, Foundation, NSObject, NSString, NSArray, NSDictionary, NSDate, NSData, property list, NSArchiver, NSCalendar, Unicode, NSUUID, mulle-sde, BSD">
+   <meta name="robots" content="index,follow">
+   <meta name="author" content="Mulle kybernetiK (Nat!)">
+
+   <!-- social -->
+   <meta property="og:title" content="MulleFoundation — The Foundation library for mulle-objc">
+   <meta property="og:description" content="Value and container classes, property lists, key-value coding, archiving, calendars, Unicode, locking and the OS layer for mulle-objc.">
+   <meta property="og:type" content="website">
+   <meta property="og:url" content="https://mullefoundation.github.io/">
+   <meta property="og:site_name" content="MulleFoundation">
+   <meta property="og:image" content="https://mullefoundation.github.io/assets/social.png?v=1">
+   <meta property="og:image:type" content="image/png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="675">
+   <meta property="og:image:alt" content="MulleFoundation — The Foundation library for mulle-objc">
+   <meta name="twitter:card" content="summary_large_image">
+   <meta name="twitter:site" content="@mulle_nat">
+   <meta name="twitter:creator" content="@mulle_nat">
+   <meta name="twitter:title" content="MulleFoundation — The Foundation library for mulle-objc">
+   <meta name="twitter:description" content="Value and container classes, property lists, key-value coding, archiving, calendars, Unicode, locking and the OS layer for mulle-objc.">
+   <meta name="twitter:image" content="https://mullefoundation.github.io/assets/social.png?v=1">
+   <meta name="twitter:image:alt" content="MulleFoundation — The Foundation library for mulle-objc">
+
+   <link rel="stylesheet" href="style.css">
+   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+   <link rel="alternate" type="text/markdown" href="llms.txt" title="MulleFoundation for AI assistants">
+
+   <script type="application/ld+json">
+   {
+      "@context": "https://schema.org",
+      "@type": "SoftwareSourceCode",
+      "name": "MulleFoundation",
+      "description": "The Foundation library for mulle-objc: value and container classes, property lists, key-value coding, archiving, calendars, Unicode, locking and the platform layer.",
+      "programmingLanguage": "Objective-C",
+      "runtimePlatform": ["Linux", "macOS", "Windows"],
+      "license": "https://opensource.org/licenses/BSD-3-Clause",
+      "url": "https://mullefoundation.github.io/",
+      "codeRepository": "https://github.com/MulleFoundation",
+      "keywords": ["MulleFoundation", "mulle-objc", "Objective-C", "Foundation", "NSString", "NSArray", "NSDictionary", "NSDate", "NSData", "property list", "NSArchiver", "NSCalendar", "Unicode", "NSUUID", "NSLock"],
+      "author": { "@type": "Person", "name": "Nat!", "url": "https://www.mulle-kybernetik.com/weblog" },
+      "isPartOf": { "@type": "SoftwareApplication", "name": "mulle-objc", "url": "https://mulle-objc.github.io/" }
+   }
+   </script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<main id="main">
+
+   <!-- ============================================================ HERO -->
+   <section class="hero">
+      <div class="wrap hero-copy">
+         <p class="kicker">values · collections · os · mulle-objc</p>
+         <h1 class="wordmark">Mulle<span class="accent">Foundation</span></h1>
+         <p class="hero-sub">
+            The Foundation library for mulle-objc: value and container classes,
+            property lists, key-value coding, archiving, calendars, Unicode,
+            locking and the platform layer. Plug-and-play components on
+            MulleObjC and mulle-core.
+         </p>
+      </div>
+   </section>
+
+   <!-- ========================================================== PROJECTS -->
+   <section class="section" id="projects">
+      <div class="gallery">
+         <a class="gcard" style="--top: #f2c94c" href="https://github.com/MulleFoundation/MulleObjCTimeFoundation" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">💰</span><span class="gcard-name">MulleObjCTimeFoundation</span></span>
+            <span class="gcard-desc">Time classes for the Foundation: NSDate, NSTimeInterval and NSTimer, interfacing with mulle-time.</span>
+            <span class="gcard-repo">MulleFoundation / MulleObjCTimeFoundation ↗</span>
+         </a>
+         <a class="gcard" style="--top: #5cc8e8" href="https://github.com/MulleFoundation/MulleObjCValueFoundation" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">💶</span><span class="gcard-name">MulleObjCValueFoundation</span></span>
+            <span class="gcard-desc">Value classes NSNumber, NSString, NSDate and NSData — the value side of the Foundation, with no I/O.</span>
+            <span class="gcard-repo">MulleFoundation / MulleObjCValueFoundation ↗</span>
+         </a>
+         <a class="gcard" style="--top: #e57a96" href="https://github.com/MulleFoundation/MulleObjCContainerFoundation" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">🛍️</span><span class="gcard-name">MulleObjCContainerFoundation</span></span>
+            <span class="gcard-desc">Container classes like NSArray, NSSet and NSDictionary, built on MulleObjC and mulle-container.</span>
+            <span class="gcard-repo">MulleFoundation / MulleObjCContainerFoundation ↗</span>
+         </a>
+         <a class="gcard" style="--top: #f07f55" href="https://github.com/MulleFoundation/MulleObjCStandardFoundation" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">🚤</span><span class="gcard-name">MulleObjCStandardFoundation</span></span>
+            <span class="gcard-desc">Objective-C classes based on the C standard library, building on the value and container libraries. Platform-independent and without I/O.</span>
+            <span class="gcard-repo">MulleFoundation / MulleObjCStandardFoundation ↗</span>
+         </a>
+         <a class="gcard" style="--top: #e8b84a" href="https://github.com/MulleFoundation/MulleObjCKVCFoundation" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">🔑</span><span class="gcard-name">MulleObjCKVCFoundation</span></span>
+            <span class="gcard-desc">Key-value coding for the class system: valueForKey: and key paths as a runtime interpretation scheme, via categories on NSObject, NSArray and NSSet.</span>
+            <span class="gcard-repo">MulleFoundation / MulleObjCKVCFoundation ↗</span>
+         </a>
+         <a class="gcard" style="--top: #ef6a5a" href="https://github.com/MulleFoundation/MulleObjCMathFoundation" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">📈</span><span class="gcard-name">MulleObjCMathFoundation</span></span>
+            <span class="gcard-desc">NSNumber refinements that use the math library (libm), extending MulleObjCValueFoundation.</span>
+            <span class="gcard-repo">MulleFoundation / MulleObjCMathFoundation ↗</span>
+         </a>
+         <a class="gcard" style="--top: #b07d4f" href="https://github.com/MulleFoundation/MulleObjCArchiverFoundation" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">🚪</span><span class="gcard-name">MulleObjCArchiverFoundation</span></span>
+            <span class="gcard-desc">NSCoding classes like NSArchiver and NSUnarchiver — serialize objects into files or NSData for transport and caches.</span>
+            <span class="gcard-repo">MulleFoundation / MulleObjCArchiverFoundation ↗</span>
+         </a>
+         <a class="gcard" style="--top: #e45c54" href="https://github.com/MulleFoundation/MulleObjCCalendarFoundation" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">📆</span><span class="gcard-name">MulleObjCCalendarFoundation</span></span>
+            <span class="gcard-desc">Calendar support with Gregorian and Julian NSCalendar implementations.</span>
+            <span class="gcard-repo">MulleFoundation / MulleObjCCalendarFoundation ↗</span>
+         </a>
+         <a class="gcard" style="--top: #6f9db8" href="https://github.com/MulleFoundation/MulleObjCPlistFoundation" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">🏢</span><span class="gcard-name">MulleObjCPlistFoundation</span></span>
+            <span class="gcard-desc">Property list parsing and printing in the classic Objective-C plist format.</span>
+            <span class="gcard-repo">MulleFoundation / MulleObjCPlistFoundation ↗</span>
+         </a>
+         <a class="gcard" style="--top: #8fb3d9" href="https://github.com/MulleFoundation/MulleObjCINIFoundation" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">📄</span><span class="gcard-name">MulleObjCINIFoundation</span></span>
+            <span class="gcard-desc">INI property list parsing and printing, hooked into NSPropertyListSerialization.</span>
+            <span class="gcard-repo">MulleFoundation / MulleObjCINIFoundation ↗</span>
+         </a>
+         <a class="gcard" style="--top: #e9c15a" href="https://github.com/MulleFoundation/MulleObjCRegexFoundation" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">🫅</span><span class="gcard-name">MulleObjCRegexFoundation</span></span>
+            <span class="gcard-desc">Search and replace with regular expressions or wildcards in NSString.</span>
+            <span class="gcard-repo">MulleFoundation / MulleObjCRegexFoundation ↗</span>
+         </a>
+         <a class="gcard" style="--top: #e6cf58" href="https://github.com/MulleFoundation/MulleObjCUnicodeFoundation" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">🤓</span><span class="gcard-name">MulleObjCUnicodeFoundation</span></span>
+            <span class="gcard-desc">Unicode 3.x support for mulle-objc: categories on NSString and NSCharacterSet rather than new classes.</span>
+            <span class="gcard-repo">MulleFoundation / MulleObjCUnicodeFoundation ↗</span>
+         </a>
+         <a class="gcard" style="--top: #5b7fd6" href="https://github.com/MulleFoundation/MulleObjCUUIDFoundation" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">🛂</span><span class="gcard-name">MulleObjCUUIDFoundation</span></span>
+            <span class="gcard-desc">Provides NSUUID: generates uuid4 NSStrings and NSData, with the variant and version bits handled properly.</span>
+            <span class="gcard-repo">MulleFoundation / MulleObjCUUIDFoundation ↗</span>
+         </a>
+         <a class="gcard" style="--top: #4a9ee8" href="https://github.com/MulleFoundation/MulleObjCBundleFoundation" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">🧳</span><span class="gcard-name">MulleObjCBundleFoundation</span></span>
+            <span class="gcard-desc">MulleBundle finds resources, loads and unloads shared libraries, and reads assets straight from a zip archive embedded in the executable.</span>
+            <span class="gcard-repo">MulleFoundation / MulleObjCBundleFoundation ↗</span>
+         </a>
+         <a class="gcard" style="--top: #62b0b8" href="https://github.com/MulleFoundation/MulleObjCOSFoundation" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">💻</span><span class="gcard-name">MulleObjCOSFoundation</span></span>
+            <span class="gcard-desc">Platform-dependent classes and categories like NSTask and NSPipe, plus NSString support for the native C string encoding.</span>
+            <span class="gcard-repo">MulleFoundation / MulleObjCOSFoundation ↗</span>
+         </a>
+         <a class="gcard" style="--top: #e07a4a" href="https://github.com/MulleFoundation/MulleObjCOSBaseFoundation" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">🧰</span><span class="gcard-name">MulleObjCOSBaseFoundation</span></span>
+            <span class="gcard-desc">OS base classes over Unix syscalls: NSFileHandle, NSFileManager, NSProcessInfo, NSRunLoop, NSTask, NSPipe and NSUserDefaults, with no system-specific headers.</span>
+            <span class="gcard-repo">MulleFoundation / MulleObjCOSBaseFoundation ↗</span>
+         </a>
+         <a class="gcard" style="--top: #b9c95a" href="https://github.com/MulleFoundation/MulleObjCBSDFoundation" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">🧩</span><span class="gcard-name">MulleObjCBSDFoundation</span></span>
+            <span class="gcard-desc">Code shared by FreeBSD, Darwin and other BSD-like systems. Status: BSD → Posix → OSBase.</span>
+            <span class="gcard-repo">MulleFoundation / MulleObjCBSDFoundation ↗</span>
+         </a>
+         <a class="gcard" style="--top: #e35d66" href="https://github.com/MulleFoundation/MulleObjCDarwinFoundation" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">🍎</span><span class="gcard-name">MulleObjCDarwinFoundation</span></span>
+            <span class="gcard-desc">Darwin mixin categories that don't expose their own header. Status: Darwin → BSD → Posix → OSBase.</span>
+            <span class="gcard-repo">MulleFoundation / MulleObjCDarwinFoundation ↗</span>
+         </a>
+         <a class="gcard" style="--top: #a678d8" href="https://github.com/MulleFoundation/MulleObjCFreeBSDFoundation" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">😈</span><span class="gcard-name">MulleObjCFreeBSDFoundation</span></span>
+            <span class="gcard-desc">FreeBSD mixin categories on the BSD layer, compiled with CMake. Status: FreeBSD → BSD → Posix → OSBase.</span>
+            <span class="gcard-repo">MulleFoundation / MulleObjCFreeBSDFoundation ↗</span>
+         </a>
+         <a class="gcard" style="--top: #d3a17b" href="https://github.com/MulleFoundation/MulleObjCPosixFoundation" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">🐚</span><span class="gcard-name">MulleObjCPosixFoundation</span></span>
+            <span class="gcard-desc">Fills the declared future Foundation functionality with POSIX system calls — categories on top of the OS base.</span>
+            <span class="gcard-repo">MulleFoundation / MulleObjCPosixFoundation ↗</span>
+         </a>
+         <a class="gcard" style="--top: #e2c24c" href="https://github.com/MulleFoundation/MulleObjCLinuxFoundation" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">🐧</span><span class="gcard-name">MulleObjCLinuxFoundation</span></span>
+            <span class="gcard-desc">Linux mixin categories and platform tweaks such as locale handling. Status: Linux → Posix → OSBase.</span>
+            <span class="gcard-repo">MulleFoundation / MulleObjCLinuxFoundation ↗</span>
+         </a>
+         <a class="gcard" style="--top: #61a7e6" href="https://github.com/MulleFoundation/MulleObjCWindowsFoundation" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">🪟</span><span class="gcard-name">MulleObjCWindowsFoundation</span></span>
+            <span class="gcard-desc">Windows support for the Foundation: file, process, run loop, locale, date and string categories.</span>
+            <span class="gcard-repo">MulleFoundation / MulleObjCWindowsFoundation ↗</span>
+         </a>
+         <a class="gcard" style="--top: #c97a5e" href="https://github.com/MulleFoundation/MulleFoundationBase" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">🧱</span><span class="gcard-name">MulleFoundationBase</span></span>
+            <span class="gcard-desc">Amalgamation of the platform-independent MulleFoundation libraries below MulleObjCOSFoundation: one library to link, faster builds, same #import statements.</span>
+            <span class="gcard-repo">MulleFoundation / MulleFoundationBase ↗</span>
+         </a>
+         <a class="gcard" style="--top: #d9a04a" href="https://github.com/MulleFoundation/MulleFoundation" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">🧱</span><span class="gcard-name">MulleFoundation</span></span>
+            <span class="gcard-desc">The full MulleFoundation amalgamation — the convenient wrapper around the MulleFoundation libraries, with a single library and header.</span>
+            <span class="gcard-repo">MulleFoundation / MulleFoundation ↗</span>
+         </a>
+         <a class="gcard" style="--top: #a9c7e8" href="https://github.com/MulleFoundation/Foundation" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">💍</span><span class="gcard-name">Foundation</span></span>
+            <span class="gcard-desc">MulleFoundation with improved compatibility and legacy support, including #import &lt;Foundation/Foundation.h&gt;, NSMutableCopying and runtime glue.</span>
+            <span class="gcard-repo">MulleFoundation / Foundation ↗</span>
+         </a>
+         <a class="gcard" style="--top: #7f9fc0" href="https://github.com/MulleFoundation/objc-compat" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">🔗</span><span class="gcard-name">objc-compat</span></span>
+            <span class="gcard-desc">Glue for Objective-C code across different runtimes: portable variable-argument calls and the right runtime headers per platform.</span>
+            <span class="gcard-repo">MulleFoundation / objc-compat ↗</span>
+         </a>
+         <a class="gcard" style="--top: #f5a623" href="https://github.com/MulleFoundation/MulleObjCStandardFoundation-startup" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">▶️</span><span class="gcard-name">MulleObjCStandardFoundation-startup</span></span>
+            <span class="gcard-desc">Startup stub providing __register_mulle_objc_universe for executables linked against MulleObjCStandardFoundation.</span>
+            <span class="gcard-repo">MulleFoundation / MulleObjCStandardFoundation-startup ↗</span>
+         </a>
+         <a class="gcard" style="--top: #e87845" href="https://github.com/MulleFoundation/Foundation-startup" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">▶️</span><span class="gcard-name">Foundation-startup</span></span>
+            <span class="gcard-desc">Startup stub providing __register_mulle_objc_universe for executables linked against Foundation.</span>
+            <span class="gcard-repo">MulleFoundation / Foundation-startup ↗</span>
+         </a>
+         <a class="gcard" style="--top: #d9a84e" href="https://github.com/MulleFoundation/MulleFoundation-startup" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">▶️</span><span class="gcard-name">MulleFoundation-startup</span></span>
+            <span class="gcard-desc">Startup stub providing __register_mulle_objc_universe for executables linked against MulleFoundation.</span>
+            <span class="gcard-repo">MulleFoundation / MulleFoundation-startup ↗</span>
+         </a>
+         <a class="gcard" style="--top: #f0c24b" href="https://github.com/MulleFoundation/mulle-foundation-developer" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">👑</span><span class="gcard-name">mulle-foundation-developer</span></span>
+            <span class="gcard-desc">mulle-sde extensions for developing MulleFoundation code: project templates and build glue for the Foundation libraries.</span>
+            <span class="gcard-repo">MulleFoundation / mulle-foundation-developer ↗</span>
+         </a>
+         <a class="gcard" style="--top: #9b7fd0" href="https://github.com/MulleFoundation/foundation-developer" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">👒</span><span class="gcard-name">foundation-developer</span></span>
+            <span class="gcard-desc">Objective-C development with mulle-sde and the mulle-objc Foundation: the most convenient way to install mulle-objc and its developer packages on Homebrew and apt.</span>
+            <span class="gcard-repo">MulleFoundation / foundation-developer ↗</span>
+         </a>
+         <a class="gcard" style="--top: #d9b36c" href="https://github.com/MulleFoundation/mulle-bunchobjects" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">👨‍👩‍👧‍👦</span><span class="gcard-name">mulle-bunchobjects</span></span>
+            <span class="gcard-desc">Allocates instances in bunches instead of one malloc at a time; the memory is reused or released once every object in the bunch is gone.</span>
+            <span class="gcard-repo">MulleFoundation / mulle-bunchobjects ↗</span>
+         </a>
+         <a class="gcard" style="--top: #b8b0a2" href="https://github.com/MulleFoundation/mulle-pq" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">⛪️</span><span class="gcard-name">mulle-pq</span></span>
+            <span class="gcard-desc">A 'jq' for property lists: run a jq filter over a plist and get JSON, Plist or XML back.</span>
+            <span class="gcard-repo">MulleFoundation / mulle-pq ↗</span>
+         </a>
+         <a class="gcard" style="--top: #e0b76a" href="https://github.com/MulleFoundation/MulleThread" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">🍝</span><span class="gcard-name">MulleThread</span></span>
+            <span class="gcard-desc">A thread that sleeps until nudged: NSConditionLock and NSThread combined for the invocation queue.</span>
+            <span class="gcard-repo">MulleFoundation / MulleThread ↗</span>
+         </a>
+         <a class="gcard" style="--top: #e6a35c" href="https://github.com/MulleFoundation/MulleInvocationQueue" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">🚶🚶🚶</span><span class="gcard-name">MulleInvocationQueue</span></span>
+            <span class="gcard-desc">Runs NSInvocations serially in a separate thread. Feed the queue on your current thread and it executes methods in order.</span>
+            <span class="gcard-repo">MulleFoundation / MulleInvocationQueue ↗</span>
+         </a>
+         <a class="gcard" style="--top: #d6b07c" href="https://github.com/MulleFoundation/MulleObjCExpatFoundation" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">👴🏼</span><span class="gcard-name">MulleObjCExpatFoundation</span></span>
+            <span class="gcard-desc">XML parser based on MulleObjCStandardFoundation and libexpat, adding XML capability to NSPropertyListSerialization.</span>
+            <span class="gcard-repo">MulleFoundation / MulleObjCExpatFoundation ↗</span>
+         </a>
+         <a class="gcard" style="--top: #7aa6b8" href="https://github.com/MulleFoundation/MulleObjCInetOSFoundation" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">📠💻</span><span class="gcard-name">MulleObjCInetOSFoundation</span></span>
+            <span class="gcard-desc">OS-specific extensions to NSHost and NSURL.</span>
+            <span class="gcard-repo">MulleFoundation / MulleObjCInetOSFoundation ↗</span>
+         </a>
+         <a class="gcard" style="--top: #d8b24a" href="https://github.com/MulleFoundation/MulleObjCLockFoundation" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">🔐</span><span class="gcard-name">MulleObjCLockFoundation</span></span>
+            <span class="gcard-desc">Locking support for mulle-objc: NSLock and other locking classes.</span>
+            <span class="gcard-repo">MulleFoundation / MulleObjCLockFoundation ↗</span>
+         </a>
+         <!--
+            Not published on GitHub yet — uncomment when the repo exists.
+
+         <a class="gcard" style="--top: #d9a273" href="https://github.com/MulleFoundation/MulleObjCDecimalFoundation" rel="noopener">
+            <span class="gcard-top"><span class="gcard-icon" aria-hidden="true">🤲🏻</span><span class="gcard-name">MulleObjCDecimalFoundation</span></span>
+            <span class="gcard-desc">Large decimal numbers: NSDecimal and NSDecimalNumber, plus parsing decimals with NSScanner.</span>
+            <span class="gcard-repo">MulleFoundation / MulleObjCDecimalFoundation ↗</span>
+         </a>
+         -->
+      </div>
+
+      <p class="gallery-note">
+         The modules are also standalone projects on
+         <a href="https://github.com/MulleFoundation" rel="noopener">github.com/MulleFoundation</a>,
+         if you want only one of them.
+      </p>
+   </section>
+
+</main>
+
+<footer class="site-footer">
+   <div class="wrap footer-inner">
+      <div class="footer-top">
+         <div class="footer-brand">
+            <p class="footer-logo"><span class="brand-mark" aria-hidden="true">MF</span> Mulle<span class="accent">Foundation</span></p>
+            <p>The Foundation library for mulle-objc.</p>
+            <p class="footer-fine">By <a href="https://www.mulle-kybernetik.com/weblog" rel="noopener">Nat! (Mulle kybernetiK)</a>.</p>
+         </div>
+
+         <div class="footer-cols">
+            <div>
+               <h4>Elsewhere</h4>
+               <a href="https://github.com/MulleFoundation" rel="noopener">Organization</a>
+               <a href="https://mulle-objc.github.io/" rel="noopener">mulle-objc</a>
+               <a href="https://mulle-core.github.io/" rel="noopener">mulle-core</a>
+               <a href="https://mulle-sde.github.io/" rel="noopener">mulle-sde</a>
+               <a href="https://mulleweb.github.io/" rel="noopener">MulleWeb</a>
+               <a href="https://mulle-gfx.github.io/" rel="noopener">mulle-gfx</a>
+            </div>
+            <div>
+               <h4>Community</h4>
+               <a href="https://discord.gg/5PAnRR28aM" rel="noopener">Discord</a>
+            </div>
+         </div>
+      </div>
+
+      <div class="footer-bottom">
+         <p>© 2026 Nat! · Mulle kybernetiK · BSD-3-Clause</p>
+      </div>
+   </div>
+</footer>
+
+</body>
+</html>

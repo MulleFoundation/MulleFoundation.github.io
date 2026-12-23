@@ -1,0 +1,62 @@
+# MulleFoundation
+
+> The Foundation library for mulle-objc. MulleFoundation is a collection of
+> small, optional Objective-C libraries that together provide the Foundation
+> classes: values, containers, property lists, key-value coding, archiving,
+> calendars, Unicode, UUIDs, bundles, locking and the platform layer.
+
+## What it is
+
+MulleFoundation is the Foundation library written for mulle-objc. It is
+designed as a plug-and-play system: optional components can be left out with
+no ill side-effect, and as little as possible is linked into a shared library
+or executable so an optimizing pass can drop unused parts.
+
+It builds on MulleObjC and mulle-core. Some components bring their own
+outside dependencies, such as libexpat for XML parsing.
+
+## Components
+
+Every component is also a standalone project on GitHub.
+
+- **Core values and containers** — MulleObjCTimeFoundation (NSDate, NSTimer),
+  MulleObjCValueFoundation (NSNumber, NSString, NSDate, NSData),
+  MulleObjCContainerFoundation (NSArray, NSSet, NSDictionary),
+  MulleObjCStandardFoundation, MulleObjCMathFoundation.
+- **Data and serialization** — MulleObjCPlistFoundation (property lists),
+  MulleObjCINIFoundation (INI), MulleObjCExpatFoundation (XML via libexpat),
+  MulleObjCArchiverFoundation (NSArchiver/NSUnarchiver),
+  MulleObjCKVCFoundation (key-value coding).
+- **Text and identifiers** — MulleObjCUnicodeFoundation, MulleObjCRegexFoundation,
+  MulleObjCUUIDFoundation (NSUUID, uuid4).
+- **Dates and resources** — MulleObjCCalendarFoundation (Gregorian and Julian
+  NSCalendar), MulleObjCBundleFoundation (MulleBundle, resources, libraries and
+  embedded zip assets).
+- **Operating system layer** — MulleObjCOSFoundation (NSTask, NSPipe),
+  MulleObjCOSBaseFoundation, MulleObjCBSDFoundation, MulleObjCDarwinFoundation,
+  MulleObjCFreeBSDFoundation, MulleObjCPosixFoundation, MulleObjCLinuxFoundation,
+  MulleObjCWindowsFoundation, MulleObjCInetOSFoundation, MulleObjCLockFoundation.
+- **Amalgamations** — MulleFoundationBase (platform-independent libraries) and
+  MulleFoundation (the full library), plus Foundation with compatibility and
+  legacy support.
+- **Startup and runtime** — MulleObjCStandardFoundation-startup,
+  Foundation-startup, MulleFoundation-startup, objc-compat, mulle-bunchobjects.
+- **Threads and tools** — MulleThread, MulleInvocationQueue, mulle-pq (jq for
+  property lists), mulle-foundation-developer and foundation-developer
+  (mulle-sde extensions).
+
+## Install
+
+The recommended entry point is `foundation-developer`, which installs
+mulle-objc and the MulleFoundation for use with mulle-sde on Homebrew and apt.
+Individual libraries can also be added with mulle-sde:
+
+    mulle-sde add github:MulleFoundation/MulleFoundation
+
+## Links
+
+- Organization: https://github.com/MulleFoundation
+- mulle-objc: https://mulle-objc.github.io/
+- mulle-core: https://mulle-core.github.io/
+- mulle-sde: https://mulle-sde.github.io/
+- License: BSD-3-Clause
