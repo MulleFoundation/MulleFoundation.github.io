@@ -58,6 +58,7 @@ libraries). To retint a card, change its `style="--top: #rrggbb"`.
 | `index.html`            | Landing page (semantic HTML + JSON-LD)              |
 | `style.css`             | All styling (flat dark blue monospace theme)        |
 | `assets/favicon.svg`    | Favicon (`MF` mark)                                 |
+| `assets/mulle-objc-logo.png` | mulle-objc seal beside the wordmark            |
 | `assets/social.png`     | Social preview card (1200×675, text only)           |
 | `assets/social.html`    | Source for the social preview card                  |
 | `llms.txt`              | The same story as prose, for AI assistants          |
